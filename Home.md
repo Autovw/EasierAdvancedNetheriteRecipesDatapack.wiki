@@ -1,0 +1,14 @@
+## Welcome to the Easier Advanced Netherite Recipes Datapack wiki!
+
+_Easier Advanced Netherite Recipes_ is a Datapack designed for the [Advanced Netherite](https://www.curseforge.com/minecraft/mc-mods/advanced-netherite) mod made by Autovw.
+This Datapack adds in the old crafting recipes from Advanced Netherite 1.0.0 - 1.3.0.
+
+The crafting recipes can be found [here!](https://github.com/Autovw/AdvancedNetherite/wiki/Classic-Crafting-Recipes)
+
+#### 💾 Download Datapack:
+* [1.16.3 / 1.16.5](https://github.com/Autovw/EasierAdvancedNetheriteRecipesDatapack/releases/tag/1.0-1.16)
+
+#### ❔ How to install Datapack:
+Put the downloaded _.zip_ file inside: ``C:\Users\{USER}\AppData\Roaming\.minecraft\saves\{WORLD}\datapacks\``.
+
+Upon joining the world trigger the ``/reload`` command and the Datapack should enable itself.
