@@ -7,6 +7,7 @@ This Datapack adds in the old crafting recipes from Advanced Netherite 1.0.0 - 1
 The crafting recipes can be found [here!](https://github.com/Autovw/AdvancedNetherite/wiki/Classic-Crafting-Recipes)
 
 #### 💾 Download Datapack:
+* [1.17.1+](https://github.com/Autovw/EasierAdvancedNetheriteRecipesDatapack/releases/tag/1.0-1.17)
 * [1.16.3 / 1.16.5](https://github.com/Autovw/EasierAdvancedNetheriteRecipesDatapack/releases/tag/1.0-1.16)
 
 **Important note!** This datapack requires Advanced Netherite 1.4.0+ to be installed!
