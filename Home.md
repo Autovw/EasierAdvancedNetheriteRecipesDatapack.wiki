@@ -10,7 +10,7 @@ The crafting recipes can be found [here!](https://github.com/Autovw/AdvancedNeth
 * [1.17.1+](https://github.com/Autovw/EasierAdvancedNetheriteRecipesDatapack/releases/tag/1.0-1.17)
 * [1.16.3 / 1.16.5](https://github.com/Autovw/EasierAdvancedNetheriteRecipesDatapack/releases/tag/1.0-1.16)
 
-**Important note!** This datapack requires Advanced Netherite 1.4.0+ to be installed!
+**Important note!** This datapack requires Advanced Netherite 1.4.0 / 1.6.0 to be installed!
 
 #### ❔ How to install Datapack:
 Put the downloaded _.zip_ file inside: ``C:\Users\{USER}\AppData\Roaming\.minecraft\saves\{WORLD}\datapacks\``.
